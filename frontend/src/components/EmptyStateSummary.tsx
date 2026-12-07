@@ -32,10 +32,10 @@ export function EmptyStateSummary({
     >
       <FileQuestion className="w-16 h-16 text-gray-300 mb-4" />
       <h3 className="text-lg font-semibold text-gray-900 mb-2">
-        No Summary Generated Yet
+        尚未生成摘要
       </h3>
       <p className="text-sm text-gray-500 mb-6 max-w-md">
-        Generate an AI-powered summary of your meeting transcript to get key points, action items, and decisions.
+        使用 AI 为您的会议转录生成摘要，快速获取要点、行动项和决策。
       </p>
 
       {error && (
@@ -54,13 +54,13 @@ export function EmptyStateSummary({
                 className="gap-2"
               >
                 <Sparkles className="w-4 h-4" />
-                {isGenerating ? 'Generating...' : error ? 'Retry summary' : 'Generate Summary'}
+                {isGenerating ? '生成中...' : error ? '重试生成摘要' : '生成摘要'}
               </Button>
             </div>
           </TooltipTrigger>
           {!hasModel && (
             <TooltipContent>
-              <p>Please select a model in Settings first</p>
+              <p>请先在设置中选择一个模型</p>
             </TooltipContent>
           )}
         </Tooltip>
@@ -68,7 +68,7 @@ export function EmptyStateSummary({
 
       {!hasModel && (
         <p className="text-xs text-amber-600 mt-3">
-          Please select a model in Settings first
+          请先在设置中选择一个模型
         </p>
       )}
     </motion.div>

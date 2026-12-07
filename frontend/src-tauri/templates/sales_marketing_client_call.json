@@ -1,44 +1,44 @@
 {
-      "name": "Client / Sales Meeting",
-      "description": "Capture client goals, deliverables, and next steps.",
+      "name": "客户 / 销售会议",
+      "description": "记录客户目标、交付物及后续步骤。",
       "sections": [
         {
-          "title": "Meeting Metadata",
-          "instruction": "Date, time, location/modality, account manager",
+          "title": "会议元数据",
+          "instruction": "日期、时间、地点/形式、客户经理",
           "format": "string"
         },
         {
-          "title": "Attendees",
-          "instruction": "Client and vendor attendees with roles",
+          "title": "参会人员",
+          "instruction": "客户与我方参会人员及其角色",
           "format": "list"
         },
         {
-          "title": "Client Goals & Success Criteria",
-          "instruction": "What the client wants to achieve and how success will be measured",
+          "title": "客户目标与成功标准",
+          "instruction": "客户希望达成的目标以及如何衡量成功",
           "format": "paragraph"
         },
         {
-          "title": "Agreed Deliverables",
-          "instruction": "Deliverables, owners, and due dates",
+          "title": "已确认交付物",
+          "instruction": "交付物、负责人及截止日期",
           "format": "list",
-          "item_format": "| **Deliverable** | **Owner** | **Due Date** |\n| --- | --- | --- |"
+          "item_format": "| **交付物** | **负责人** | **截止日期** |\n| --- | --- | --- |"
         },
         {
-          "title": "Commercial Terms Discussed",
-          "instruction": "Pricing, SLAs, payment terms or contract items discussed",
+          "title": "讨论的商务条款",
+          "instruction": "讨论的价格、SLA、付款条件或合同条款",
           "format": "paragraph"
         },
         {
-          "title": "Risks & Concerns",
-          "instruction": "Client concerns, blockers, or escalation items",
+          "title": "风险与顾虑",
+          "instruction": "客户顾虑、阻碍事项或需升级处理的问题",
           "format": "list",
-          "item_format": "| **Concern** | **Impact** | **Owner** |\n| --- | --- | --- |"
+          "item_format": "| **顾虑** | **影响** | **负责人** |\n| --- | --- | --- |"
         },
         {
-          "title": "Next Steps",
-          "instruction": "Actions, owners, and due dates",
+          "title": "后续步骤",
+          "instruction": "行动项、负责人及截止日期",
           "format": "list",
-          "item_format": "| **Owner** | **Action** | **Due Date** |\n| --- | --- | --- |"
+          "item_format": "| **负责人** | **行动** | **截止日期** |\n| --- | --- | --- |"
         }
       ]
     }

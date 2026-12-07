@@ -44,6 +44,26 @@ A privacy-first AI meeting assistant that captures, transcribes, and summarizes 
 
 ---
 
+> ## 🇨🇳 Meetily v0.5.0 简体中文汉化版（Windows Vulkan 独显加速）
+>
+> 本仓库 Fork 自上游开源项目 **[Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily)**（遵循 **MIT 开源协议**），基于 **`v0.5.0`** 进行了完整的**简体中文界面汉化**，并额外提供 **Windows x64 预编译安装包（内置 Vulkan GPU 加速）**。
+>
+> ### 汉化范围
+> * ✅ 主界面、侧边栏、录音控制与实时转录视图
+> * ✅ 会议详情页、AI 摘要面板、音频导入与重新转录弹窗
+> * ✅ 全部设置页（偏好设置、音频设备、语言选择、Whisper / Parakeet / 内置模型管理、Beta 与关于页面）
+> * ✅ 首次启动引导流程、更新提示与转录恢复弹窗
+> * ✅ 6 套内置会议摘要模板（标准会议、每日站会、项目同步、复盘会等）
+>
+> ### Windows 开箱即用
+> 前往 **[Releases](https://github.com/Cainissac/meetily-zh/releases/latest)** 下载 `meetily_0.5.0-zh_x64-setup.exe`，安装即可使用：
+> * **支持国内会议软件**：通过系统音频内录 + 麦克风双通道捕获，无需 Bot 进会，直接适配腾讯会议、钉钉、飞书等。
+> * **Vulkan 独显加速**：安装包已启用 Vulkan GPU 加速，N 卡 / A 卡 / 核显均可加速本地 Whisper 转写。
+> * **接入 DeepSeek 等国内大模型**：在「设置 → 摘要模型 → 自定义 OpenAI」中填写 `https://api.deepseek.com/v1`、模型 `deepseek-chat` 与你的 API Key 即可。
+> * *注：本汉化版建议不要在软件内点击官方原版自动更新，否则会覆盖为英文原版界面。*
+
+---
+
 > **Meetily PRO Upgrade Offer** - Meetily PRO is available for users who need speaker identification, API, MCP and other integrations, advanced exports, custom summary workflows, and team-ready features. Use coupon code **LAUNCH20** for **20% off** until the next Meetily Community Edition release. Pro adds speaker identification (who said what), custom summary templates, PDF/DOCX export, and MCP, CLI and webhook integrations. [Explore Meetily PRO →](https://meetily.ai/pro/)
 
 ---

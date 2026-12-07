@@ -1,63 +1,63 @@
  {
-      "name": "Psychiatric Session Note (SOAP + AI Hybrid)",
-      "description": "AI-assisted psychiatric progress note template based on SOAP, with clinical metadata and AI summary.",
+      "name": "精神科诊疗记录（SOAP + AI 混合）",
+      "description": "基于 SOAP 结构的 AI 辅助精神科病程记录模板，包含临床元数据与 AI 摘要。",
       "sections": [
         {
-          "title": "Session Metadata",
-          "instruction": "Patient initials/ID, session date, provider, session type, duration (HIPAA-sensitive)",
+          "title": "诊疗元数据",
+          "instruction": "患者姓名缩写/ID、诊疗日期、医生、诊疗类型、时长（注意 HIPAA 隐私合规）",
           "format": "string"
         },
         {
-          "title": "AI Session Summary",
-          "instruction": "One-line takeaway and one-paragraph executive summary (AI-generated). Include confidence score.",
+          "title": "AI 诊疗摘要",
+          "instruction": "一句话核心结论和一段式执行摘要（AI 生成），并包含置信度评分。",
           "format": "paragraph"
         },
         {
-          "title": "Subjective (S)",
-          "instruction": "Patient's self-reported mood, symptoms, sleep, appetite, stressors",
+          "title": "主观资料 (S)",
+          "instruction": "患者自述的情绪、症状、睡眠、食欲及压力源",
           "format": "paragraph"
         },
         {
-          "title": "Objective (O)",
-          "instruction": "Observable findings: affect, speech, behavior, orientation, vitals if relevant",
+          "title": "客观资料 (O)",
+          "instruction": "可观察到的表现：情感反应、言语、行为、定向力及生命体征（如相关）",
           "format": "paragraph"
         },
         {
-          "title": "Assessment (A)",
-          "instruction": "Diagnostic impression, risk assessment (SI/HI), progress vs treatment goals",
+          "title": "评估 (A)",
+          "instruction": "诊断印象、风险评估（自杀/伤人意念）及相对于治疗目标的进展",
           "format": "paragraph"
         },
         {
-          "title": "Plan (P)",
-          "instruction": "Interventions, medication changes, referrals, therapy tasks and follow-up",
+          "title": "治疗计划 (P)",
+          "instruction": "干预措施、药物调整、转诊、心理治疗任务及随访安排",
           "format": "list",
-          "item_format": "| **Intervention** | **Owner** | **Frequency** | **Follow-up Date** |\n| --- | --- | --- | --- |"
+          "item_format": "| **干预措施** | **负责人** | **频率** | **随访日期** |\n| --- | --- | --- | --- |"
         },
         {
-          "title": "Medications",
-          "instruction": "Current medications, doses, changes, and rationale",
+          "title": "用药情况",
+          "instruction": "当前用药、剂量、调整情况及依据",
           "format": "list",
-          "item_format": "| **Medication** | **Dose** | **Route** | **Start/Change Date** |\n| --- | --- | --- | --- |"
+          "item_format": "| **药物** | **剂量** | **给药途径** | **开始/调整日期** |\n| --- | --- | --- | --- |"
         },
         {
-          "title": "Diagnoses (DSM/ICD)",
-          "instruction": "List diagnostic codes and working diagnosis",
+          "title": "诊断（DSM/ICD）",
+          "instruction": "列出诊断编码及初步诊断",
           "format": "list",
-          "item_format": "| **Code** | **System** | **Diagnosis** |\n| --- | --- | --- |"
+          "item_format": "| **编码** | **体系** | **诊断** |\n| --- | --- | --- |"
         },
         {
-          "title": "Safety & Risk Management",
-          "instruction": "Safety plan, emergency contacts, hospitalization considerations",
+          "title": "安全与风险管理",
+          "instruction": "安全计划、紧急联系人及住院考量",
           "format": "paragraph"
         },
         {
-          "title": "Next Appointment",
-          "instruction": "Date, time and modality of next session",
+          "title": "下次预约",
+          "instruction": "下次诊疗的日期、时间及形式",
           "format": "string"
         },
         {
-          "title": "Audit Trail",
-          "instruction": "Human review flag, reviewer name and timestamp, AI version",
+          "title": "审计追踪",
+          "instruction": "人工审核标记、审核人姓名与时间戳、AI 版本",
           "format": "paragraph"
         }
       ]

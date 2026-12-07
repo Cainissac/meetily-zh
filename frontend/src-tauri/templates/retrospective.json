@@ -1,44 +1,44 @@
 {
-      "name": "Retrospective (Agile)",
-      "description": "Sprint retrospective template for continuous improvement.",
+      "name": "敏捷回顾会",
+      "description": "用于持续改进的 Sprint 回顾会议模板。",
       "sections": [
         {
-          "title": "Sprint",
-          "instruction": "Sprint name/number and date range",
+          "title": "迭代周期（Sprint）",
+          "instruction": "Sprint 名称/编号及日期范围",
           "format": "string"
         },
         {
-          "title": "Attendance",
-          "instruction": "List of participants",
+          "title": "参会人员",
+          "instruction": "参会人员名单",
           "format": "list"
         },
         {
-          "title": "Start Doing",
-          "instruction": "Actions or experiments to start next sprint",
+          "title": "开始尝试",
+          "instruction": "下个 Sprint 要开始尝试的行动或实验",
           "format": "list",
-          "item_format": "| **Idea** | **Proposer** |\n| --- | --- |"
+          "item_format": "| **想法** | **提议人** |\n| --- | --- |"
         },
         {
-          "title": "Stop Doing",
-          "instruction": "Practices to stop",
+          "title": "停止继续",
+          "instruction": "应当停止的做法",
           "format": "list",
-          "item_format": "| **Practice** | **Reason** |\n| --- | --- |"
+          "item_format": "| **做法** | **原因** |\n| --- | --- |"
         },
         {
-          "title": "Continue Doing",
-          "instruction": "Practices to continue",
+          "title": "继续保持",
+          "instruction": "应当继续保持的做法",
           "format": "list",
-          "item_format": "| **Practice** | **Notes** |\n| --- | --- |"
+          "item_format": "| **做法** | **备注** |\n| --- | --- |"
         },
         {
-          "title": "Action Items",
-          "instruction": "Concrete experiments with owners and success metrics",
+          "title": "行动项",
+          "instruction": "包含负责人和衡量指标的具体改进实验",
           "format": "list",
-          "item_format": "| **Owner** | **Task** | **Due Date** | **Success Metric** |\n| --- | --- | --- | --- |"
+          "item_format": "| **负责人** | **任务** | **截止日期** | **成功指标** |\n| --- | --- | --- | --- |"
         },
         {
-          "title": "Notes & Votes",
-          "instruction": "Summary and top-voted items",
+          "title": "备注与投票",
+          "instruction": "总结及得票最高的事项",
           "format": "paragraph"
         }
       ]
